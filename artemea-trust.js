@@ -9,9 +9,10 @@
   var CFG = {
     whatsapp: "5491131585709",
     waMsg: "Hola Artemea! Tengo una consulta",
-    // Monto para envío gratis. null = no muestra ese mensaje.
-    freeShipFrom: null,                       // ej: 80000
+    // Monto para envío gratis. null = no muestra ese mensaje (hoy envío gratis total).
+    freeShipFrom: null,                       // ej: 80000 si vuelve a ser por monto
     barMessages: [
+      "🚚 ENVÍO GRATIS EN TODA LA TIENDA",
       "💳 3 CUOTAS SIN INTERÉS",
       "🔥 PROMO 3x2 · LLEVÁS 3, PAGÁS 2",
       "🔄 CAMBIOS FÁCILES EN TODO EL PAÍS",
