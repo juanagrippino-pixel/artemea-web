@@ -14,7 +14,7 @@
     barMessages: [
       "🚚 ENVÍO GRATIS EN TODA LA TIENDA",
       "💳 3 CUOTAS SIN INTERÉS",
-      "🔥 PROMO 3x2 · LLEVÁS 3, PAGÁS 2",
+      "🔥 50% OFF EN TODA LA WEB",
       "🔄 CAMBIOS FÁCILES EN TODO EL PAÍS",
       "💸 10% OFF PAGANDO POR TRANSFERENCIA"
     ],
